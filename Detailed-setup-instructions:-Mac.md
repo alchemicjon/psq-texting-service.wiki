@@ -1,5 +1,5 @@
 # Setup instructions: Mac
-This is a Ruby on Rails API application with a PostgreSQL database. If you already have Ruby 3.2 and PostgreSQL 14 installed, you can safely skip this page. I'm using Homebrew on a Macbook, and if you're using a similar machine and are stuck on how to run this app, you may find this guide helpful. You may also find it helpful even if you're not using a Mac, but you may need to look up commands that are appropriate for your system if that's the case.
+This is a Ruby on Rails API application with a PostgreSQL database. If you already have Ruby 3.2, PostgreSQL 14, and Ngrok installed, you can safely skip this page. I'm using Homebrew on a Macbook, and if you're using a similar machine and are stuck on how to run this app, you may find this guide helpful. You may also find it helpful even if you're not using a Mac, but you may need to look up commands that are appropriate for your system if that's the case.
 
 1. Get [homebrew](https://brew.sh/)
 You can check homebrew's site for the latest instructions, but here's what I used:
